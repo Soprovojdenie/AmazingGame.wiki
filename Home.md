@@ -21,18 +21,15 @@ canvas {
 </head>
 <body onload="startGame()">
 <script>
-
 var myGamePiece;
 var myObstacles = [];
 var myScore;
-
 function startGame() {
     myGamePiece = new component(30, 30, "#00CED1", 10, 120);
     myGamePiece.gravity = 0.5;
     myScore = new component("30px", "Consolas", "black", 280, 40, "text");
     myGameArea.start();
 }
-
 var myGameArea = {
     canvas : document.createElement("canvas"),
     start : function() {
@@ -47,7 +44,6 @@ var myGameArea = {
         this.context.clearRect(0, 0, this.canvas.width, this.canvas.height);
     }
 }
-
 function component(width, height, color, x, y, type) {
     this.type = type;
     this.score = 0;
@@ -100,7 +96,6 @@ function component(width, height, color, x, y, type) {
         return crash;
     }
 }
-
 function updateGameArea() {
     var x, height, gap, minHeight, maxHeight, minGap, maxGap;
     for (i = 0; i < myObstacles.length; i += 1) {
@@ -131,12 +126,10 @@ function updateGameArea() {
     myGamePiece.newPos();
     myGamePiece.update();
 }
-
 function everyinterval(n) {
     if ((myGameArea.frameNo / n) % 1 == 0) {return true;}
     return false;
 }
-
 function accelerate(n) {
     myGamePiece.gravity = n;
 }
