@@ -4,8 +4,8 @@
 <ol>Выполнение работы:
 <li>Зарегистрировались на сайте github.com</li>
 <li>Присоединились к репозиторию Soprovojdenie</li>
-
 <li>Отредактировали файл и загрузили его в репозиторий</li>
+<li>Создали отчет в Wiki</li></ol>
 <pre>
 Код программы:
 <!DOCTYPE html>
@@ -141,8 +141,8 @@ Use the ACCELERATE button to stay in the air
 How long can you stay alive?
 </body>
 </html>
-</pre>
+</pre><br>
 <a href="http://student/i114-20/game.html">AmazingGame</a>
-<li>Создали отчет в Wiki</li></ol>
+
 
 Вывод: Научились работать с Github
