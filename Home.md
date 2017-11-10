@@ -145,8 +145,8 @@ function accelerate(n) {
 <p>How long can you stay alive?</p>
 </body>
 </html>
-
+</pre>
 <a href="http://student/i114-20/game.html">AmazingGame</a>
-<li>Создали отчет в Wiki</li>
+<li>Создали отчет в Wiki</li></ol>
 
 Вывод: Научились работать с Github
