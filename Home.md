@@ -142,7 +142,6 @@ How long can you stay alive?
 </body>
 </html>
 </pre><br>
-<a href="http://student/i114-20/game.html">AmazingGame</a>
-
+<a href="http://student/i114-20/game.html">AmazingGame</a><br>
 
 Вывод: Научились работать с Github
