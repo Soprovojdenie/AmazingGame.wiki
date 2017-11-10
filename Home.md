@@ -137,8 +137,8 @@ function accelerate(n) {
 <br>
 <button onmousedown="accelerate(-0.2)" onmouseup="accelerate(0.05)">
 ACCELERATE</button>
-<p>Use the ACCELERATE button to stay in the air</p>
-<p>How long can you stay alive?</p>
+Use the ACCELERATE button to stay in the air
+How long can you stay alive?
 </body>
 </html>
 </pre>
